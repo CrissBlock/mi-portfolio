@@ -1,26 +1,48 @@
-# Mi Portfolio 👨‍💻
+# Cristian Bargas · CodeCraftNQN
 
-Portfolio web responsive desarrollado con **HTML5**, **CSS3**, **JavaScript** y **jQuery** para mostrar mis proyectos y habilidades como desarrollador.
+Portfolio personal y sitio de mi marca freelance **CodeCraftNQN**: desarrollo web para PyMEs y emprendedores en Neuquén, Argentina.
 
-## 🛠️ Tecnologías
-- HTML5
-- CSS3
-- JavaScript
-- jQuery
+🌐 **[cristianbargas.tech](https://cristianbargas.tech)**
 
-## 📱 Conecta conmigo
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cristian-bargas/)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CrissBlock)
+![Vista previa del portfolio](img/og-image.jpg)
 
-## 👤 Autor
-**Cristian Bargas+**  
-*Desarrollador Full-Stack*
+## Qué incluye
 
-📧 cristiannqn92@gmail.com
+- **Trabajos:** proyectos destacados, como la tienda online de Lady Queen Joyas (React, Spring Boot, JWT, MySQL, Mercado Pago).
+- **Servicios:** páginas web, tiendas online, sistemas a medida y mantenimiento, con consulta directa por WhatsApp.
+- **Sobre mí:** tecnologías con las que trabajo.
+- **Contacto:** formulario, redes y CV descargable.
 
-## 📌 Ver demoTu Tu NombreNombre
-[Visitar mi portfolio](https://tu-usuario.github.io/mi-portfolio)
+## Tecnologías
 
----
+- **HTML5** semántico y accesible (etiquetas ARIA, navegación con teclado, textos alternativos).
+- **CSS3** sin frameworks: variables, Grid, Flexbox, `clamp()` y modo claro/oscuro automático con `prefers-color-scheme`.
+- **JavaScript** sin librerías: cursor personalizado (solo con mouse) y envío del formulario con `fetch` a [Web3Forms](https://web3forms.com).
+- Respeta `prefers-reduced-motion` para quienes desactivan las animaciones.
+- SEO básico: metadatos Open Graph, `sitemap.xml` y `robots.txt`.
 
-⭐️ Si te gusta mi trabajo, ¡no dudes en contactarme!
+## Estructura
+
+```
+├── index.html
+├── css/styles.css
+├── js/app.js
+├── img/          # logo, foto, capturas e imagen para redes
+├── cv/           # CV en PDF para descargar
+├── robots.txt
+└── sitemap.xml
+```
+
+## Ver en local
+
+Es un sitio estático: alcanza con abrir `index.html` en el navegador, o levantar un servidor local, por ejemplo con la extensión Live Server de VS Code.
+
+## Contacto
+
+- Instagram: [@codecraftnqn](https://www.instagram.com/codecraftnqn/)
+- LinkedIn: [cristian-bargas](https://www.linkedin.com/in/cristian-bargas/)
+- WhatsApp: [+54 9 299 674-2743](https://wa.me/5492996742743)
+
+## Licencia
+
+Código bajo licencia [MIT](LICENSE). Las fotos, el logo y la marca CodeCraftNQN no están incluidos en la licencia.

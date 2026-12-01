@@ -1,0 +1,22 @@
+# Paquete para subir a mano (se genera desde los archivos del sitio)
+publicar/
+
+# Material de marca (logos, banners, pruebas): no es parte del sitio
+logo-instagram/
+
+# CV: el Word es el archivo de trabajo. El PDF se suma cuando esté completo
+cv/*.docx
+cv/*.pdf
+
+# Imágenes que el sitio ya no usa
+img/descarga.png
+img/1673360949959.jpg
+img/innovalabs-software-developer-6521720_1280.jpg
+img/this_is_engineering-engineer-4904884_1280.jpg
+
+# Sistema y editores
+.claude/
+.vscode/
+Thumbs.db
+desktop.ini
+.DS_Store
