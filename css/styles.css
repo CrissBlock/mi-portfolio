@@ -587,7 +587,11 @@ body{
     .stack-titulo::before{
         color: var(--petroleo);
     }
+    .stack .chips li:hover{
+        border-color: var(--marca-claro, var(--marca));
+    }
     .stack .chips li:hover svg{
+        color: var(--marca-claro, var(--marca));
         filter: brightness(.8) saturate(1.3);
     }
 }
