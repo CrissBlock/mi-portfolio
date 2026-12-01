@@ -6,7 +6,6 @@ logo-instagram/
 
 # CV: el Word es el archivo de trabajo. El PDF se suma cuando esté completo
 cv/*.docx
-cv/*.pdf
 
 # Imágenes que el sitio ya no usa
 img/descarga.png
