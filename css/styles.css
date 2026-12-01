@@ -247,6 +247,22 @@ body{
     gap: .6em;
     font-weight: 600;
 }
+/* Botones de la portada */
+.portada-botones{
+    margin: 2.5em 0 0;
+}
+@media (max-width: 480px){
+    .botones.portada-botones{
+        flex-flow: column nowrap;
+        align-items: stretch;
+        width: min(100%, 18em);
+        margin-inline: auto;
+    }
+    .portada-botones .boton{
+        justify-content: center;
+        text-align: center;
+    }
+}
 .firma .sello{
     padding: .3em .9em;
     border-radius: 999px;
@@ -799,7 +815,7 @@ body{
         padding: 2.5em 1.25em 1.5em;
     }
     .footer-firma{
-        flex-direction: column;
+        flex-flow: column nowrap;
     }
     .footer-separador{
         width: 3em;
@@ -809,7 +825,7 @@ body{
 
 @media (max-width: 768px){
     .about-content{
-        flex-direction: column;
+        flex-flow: column nowrap;
         gap: 2em;
     }
     .foto-perfil{
