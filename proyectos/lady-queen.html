@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lady Queen Joyas · Caso de estudio | Cristian Bargas</title>
+    <meta name="description" content="Cómo desarrollé la tienda online de Lady Queen Joyas: React, Spring Boot, MySQL, Redis y Mercado Pago. Catálogo, carrito, pagos, envíos y panel de administración.">
+    <meta name="color-scheme" content="dark light">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="es_AR">
+    <meta property="og:site_name" content="CodeCraftNQN">
+    <meta property="og:title" content="Lady Queen Joyas · Caso de estudio">
+    <meta property="og:description" content="Tienda online full stack con React, Spring Boot y Mercado Pago.">
+    <meta property="og:url" content="https://cristianbargas.tech/proyectos/lady-queen">
+    <meta property="og:image" content="https://cristianbargas.tech/img/lady-queen-joyas.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#06252d">
+    <link rel="canonical" href="https://cristianbargas.tech/proyectos/lady-queen">
+    <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css?v=5">
+</head>
+<body>
+
+    <div id="cursor" aria-hidden="true"></div>
+
+    <header class="header">
+        <a href="../" class="a marca" aria-label="Cristian Bargas, ir al inicio"><img src="../img/favicon.svg" alt="" width="36" height="36"><span>Cristian Bargas</span></a>
+        <nav class="nav" aria-label="Principal">
+            <ul class="ul">
+                <li class="li"><a href="../#inicio" class="a">Inicio</a></li>
+                <li class="li"><a href="../#about" class="a">Sobre mí</a></li>
+                <li class="li"><a href="../#works" class="a">Portfolio</a></li>
+                <li class="li"><a href="../#servicios" class="a">Servicios</a></li>
+                <li class="li"><a href="../#contacto" class="a">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main caso">
+
+        <section class="caso-portada">
+            <a href="../#works" class="caso-volver">← Volver al portfolio</a>
+            <p class="caso-etiqueta">Caso de estudio</p>
+            <h1 class="caso-titulo">Lady Queen Joyas</h1>
+            <p class="caso-bajada">Tienda online para una joyería de plata 925 y acero quirúrgico: catálogo, carrito, pagos con Mercado Pago, envíos y un panel para que la dueña administre todo sola.</p>
+
+            <dl class="caso-ficha">
+                <div><dt>Rol</dt><dd>Desarrollo full stack, de punta a punta</dd></div>
+                <div><dt>Período</dt><dd>Julio – octubre 2026</dd></div>
+                <div><dt>Stack</dt><dd>React · Spring Boot · MySQL</dd></div>
+                <div><dt>Calidad</dt><dd>209 tests automáticos y CI</dd></div>
+            </dl>
+
+            <a href="../img/lady-queen/inicio.webp" class="caso-portada-img" data-galeria="lady-queen" data-titulo="Inicio de la tienda">
+                <img src="../img/lady-queen/inicio.webp" alt="Página de inicio de la tienda Lady Queen Joyas" width="1280" height="800">
+            </a>
+        </section>
+
+        <section class="caso-bloque">
+            <h2 class="caso-h2">El objetivo</h2>
+            <p>Que la marca tenga su propia tienda: que cualquiera pueda ver el catálogo, elegir, pagar y recibir su compra sin escribir por mensaje, y que la dueña cargue productos, controle el stock y siga los pedidos sin depender de un programador.</p>
+        </section>
+
+        <section class="caso-bloque">
+            <h2 class="caso-h2">Qué hace la tienda</h2>
+            <ul class="caso-lista">
+                <li><strong>Catálogo</strong> con filtros por categoría y material, búsqueda y ordenamiento.</li>
+                <li><strong>Carrito guardado en el servidor</strong>: no se pierde al cambiar de dispositivo.</li>
+                <li><strong>Pago con Mercado Pago</strong> y confirmación automática del pedido cuando el pago se acredita.</li>
+                <li><strong>Cotizador de envío</strong> por código postal, o retiro en persona.</li>
+                <li><strong>Cuenta de cliente</strong> con verificación por email, recupero de contraseña y “Mis compras”.</li>
+                <li><strong>Panel de administración</strong>: productos, fotos, stock, órdenes y mensajes.</li>
+                <li><strong>Botón de arrepentimiento</strong>, como pide la ley de defensa del consumidor.</li>
+                <li><strong>SEO</strong>: títulos, descripciones, vista previa al compartir y sitemap.</li>
+            </ul>
+        </section>
+
+        <section class="caso-bloque">
+            <h2 class="caso-h2">Cómo está hecha</h2>
+            <p>Una aplicación React que habla con una API REST en Spring Boot. La API es la única que toca la base de datos y la única que habla con Mercado Pago.</p>
+
+            <div class="arquitectura" role="img" aria-label="Diagrama: el navegador con React llama a Nginx, que pasa a la API Spring Boot. La API usa MySQL, Redis y un servidor de correo, y se comunica con Mercado Pago, que avisa los pagos por webhook.">
+                <div class="arq-nodo"><strong>React 19 + Vite</strong><span>Navegador del cliente</span></div>
+                <div class="arq-flecha" aria-hidden="true">HTTPS · JWT</div>
+                <div class="arq-nodo"><strong>Nginx</strong><span>HTTPS y proxy</span></div>
+                <div class="arq-flecha" aria-hidden="true"></div>
+                <div class="arq-nodo arq-central"><strong>Spring Boot 4 · Java 21</strong><span>API REST, Spring Security</span></div>
+                <div class="arq-servicios">
+                    <div class="arq-nodo"><strong>MySQL 8</strong><span>Productos, órdenes, usuarios</span></div>
+                    <div class="arq-nodo"><strong>Redis</strong><span>Límite de intentos</span></div>
+                    <div class="arq-nodo"><strong>SMTP</strong><span>Emails de cuenta y compra</span></div>
+                    <div class="arq-nodo arq-externo"><strong>Mercado Pago</strong><span>Cobro y webhook</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="caso-bloque">
+            <h2 class="caso-h2">Decisiones técnicas</h2>
+            <div class="caso-decisiones">
+                <article>
+                    <h3>Pagos que no se pueden falsificar</h3>
+                    <p>El webhook de Mercado Pago verifica la firma HMAC de cada aviso y compara moneda y monto contra la orden. Un pago rechazado libera el stock.</p>
+                </article>
+                <article>
+                    <h3>Nunca vender dos veces la última unidad</h3>
+                    <p>Las órdenes son transaccionales y el stock usa bloqueo optimista (<code>@Version</code>). Si dos personas compran a la vez, una sola se lleva el producto.</p>
+                </article>
+                <article>
+                    <h3>Login protegido</h3>
+                    <p>JWT con un secreto que se valida al arrancar: si es débil, la API no levanta. Límite de intentos por IP con ventana deslizante, en memoria o compartido en Redis.</p>
+                </article>
+                <article>
+                    <h3>Subida de fotos segura</h3>
+                    <p>Solo JPG, PNG, WebP o AVIF de hasta 5 MB, renombradas con UUID y con protección contra rutas maliciosas.</p>
+                </article>
+                <article>
+                    <h3>Fácil de diagnosticar</h3>
+                    <p>Logs en JSON con un id por pedido que sigue también a los emails, y health checks con Spring Actuator que usa systemd para reiniciar si algo falla.</p>
+                </article>
+                <article>
+                    <h3>Integración continua</h3>
+                    <p>GitHub Actions corre lint y build del frontend, y los tests del backend contra un MySQL real, en cada push.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="caso-bloque">
+            <h2 class="caso-h2">Desafíos</h2>
+            <ul class="caso-lista">
+                <li><strong>Un reinicio en bucle.</strong> Sin servidor de correo configurado, Spring daba el health check como caído y systemd reiniciaba la API una y otra vez. Lo resolví separando el correo del health: si el mail falla, la tienda sigue vendiendo.</li>
+                <li><strong>Un límite de intentos que se podía esquivar.</strong> La IP se leía de <code>X-Forwarded-For</code> sin control, y cambiando ese encabezado se evitaba el límite. Ahora solo se confía en él si la conexión viene del propio proxy.</li>
+            </ul>
+        </section>
+
+        <section class="caso-bloque">
+            <h2 class="caso-h2">Capturas</h2>
+            <ul class="caso-galeria">
+                <li><a href="../img/lady-queen/catalogo.webp" data-galeria="lady-queen" data-titulo="Catálogo con filtros y búsqueda"><img src="../img/lady-queen/catalogo.webp" alt="Catálogo con filtros y búsqueda" width="1280" height="800" loading="lazy"><span>Catálogo</span></a></li>
+                <li><a href="../img/lady-queen/producto.webp" data-galeria="lady-queen" data-titulo="Ficha de producto"><img src="../img/lady-queen/producto.webp" alt="Ficha de producto" width="1280" height="800" loading="lazy"><span>Ficha de producto</span></a></li>
+                <li class="caso-movil"><a href="../img/lady-queen/movil-inicio.webp" data-galeria="lady-queen" data-titulo="Inicio en el celular"><img src="../img/lady-queen/movil-inicio.webp" alt="Inicio en el celular" width="780" height="1688" loading="lazy"><span>Celular</span></a></li>
+                <li class="caso-movil"><a href="../img/lady-queen/movil-producto.webp" data-galeria="lady-queen" data-titulo="Producto en el celular"><img src="../img/lady-queen/movil-producto.webp" alt="Producto en el celular" width="780" height="1688" loading="lazy"><span>Celular</span></a></li>
+            </ul>
+            <p class="caso-nota">El proyecto está documentado con 11 diagramas UML: casos de uso, despliegue, clases, la secuencia de compra y webhook, y los estados de una orden.</p>
+        </section>
+
+        <section class="caso-bloque caso-cierre">
+            <h2 class="caso-h2">¿Necesitás una tienda así?</h2>
+            <p>Te ayudo a vender online con una tienda a tu medida.</p>
+            <div class="botones">
+                <a href="../#contacto" class="boton">Hablemos</a>
+                <a href="../cv/Cristian-Bargas-CV.pdf" class="boton boton-borde" download>Descargar CV</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-firma">
+            <p class="footer-nombre">Cristian Bargas <span>Full Stack Developer</span></p>
+            <span class="footer-separador" aria-hidden="true"></span>
+            <p class="marca-pie"><img src="../img/favicon.svg" alt="" width="40" height="40">CodeCraftNQN</p>
+        </div>
+
+        <p class="footer-base">© <span id="anio">2026</span> Cristian Bargas · CodeCraftNQN</p>
+    </footer>
+
+    <script src="../js/app.js?v=3"></script>
+</body>
+</html>

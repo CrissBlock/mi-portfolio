@@ -23,7 +23,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/styles.css?v=4">
+    <link rel="stylesheet" href="css/styles.css?v=5">
 </head>
 <body>
 
@@ -143,10 +143,17 @@
                     </a>
                 </article>
                 -->
-                <article class="article">
-                    <figure class="figure">
+                <article class="article proyecto">
+                    <a href="img/lady-queen/inicio.webp" class="proyecto-portada" data-galeria="lady-queen" data-titulo="Inicio de la tienda" aria-label="Ver capturas de Lady Queen Joyas">
                         <img src="img/lady-queen-joyas.jpg" alt="Portada de la tienda Lady Queen Joyas" class="img" width="1200" height="630" loading="lazy">
-                    </figure>
+                        <span class="proyecto-contador" aria-hidden="true">5 capturas</span>
+                    </a>
+                    <ul class="miniaturas" aria-label="Capturas de Lady Queen Joyas">
+                        <li><a href="img/lady-queen/catalogo.webp" data-galeria="lady-queen" data-titulo="Catálogo con filtros y búsqueda"><img src="img/lady-queen/catalogo.webp" alt="Catálogo con filtros" width="1280" height="800" loading="lazy"></a></li>
+                        <li><a href="img/lady-queen/producto.webp" data-galeria="lady-queen" data-titulo="Ficha de producto"><img src="img/lady-queen/producto.webp" alt="Ficha de producto" width="1280" height="800" loading="lazy"></a></li>
+                        <li><a href="img/lady-queen/movil-inicio.webp" data-galeria="lady-queen" data-titulo="Inicio en el celular"><img src="img/lady-queen/movil-inicio.webp" alt="Inicio en el celular" width="780" height="1688" loading="lazy"></a></li>
+                        <li><a href="img/lady-queen/movil-producto.webp" data-galeria="lady-queen" data-titulo="Producto en el celular"><img src="img/lady-queen/movil-producto.webp" alt="Producto en el celular" width="780" height="1688" loading="lazy"></a></li>
+                    </ul>
                     <div class="h4">
                         <h3>Lady Queen Joyas</h3>
                         <p>Tienda online para una joyería: catálogo, carrito, pagos con Mercado Pago y panel de administración.</p>
@@ -160,6 +167,7 @@
                             <li>Mercado Pago</li>
                             <li>GitHub Actions</li>
                         </ul>
+                        <a href="proyectos/lady-queen" class="boton proyecto-boton">Ver el caso completo</a>
                     </div>
                 </article>
             </div>
@@ -346,6 +354,6 @@
         <p class="footer-base">© <span id="anio">2026</span> Cristian Bargas · CodeCraftNQN</p>
     </footer>
 
-    <script src="js/app.js?v=2"></script>
+    <script src="js/app.js?v=3"></script>
 </body>
 </html>

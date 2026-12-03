@@ -61,6 +61,70 @@ if (formulario) {
     });
 }
 
+// Visor de capturas. Cada enlace con data-galeria abre la imagen en grande;
+// los que comparten el mismo nombre forman una galería con anterior/siguiente.
+// Sin JS, el enlace abre la imagen sola.
+const enlacesGaleria = document.querySelectorAll('a[data-galeria]');
+
+if (enlacesGaleria.length && typeof HTMLDialogElement === 'function') {
+    const visor = document.createElement('dialog');
+    visor.className = 'visor';
+    visor.setAttribute('aria-label', 'Capturas del proyecto');
+    visor.innerHTML =
+        '<div class="visor-marco">' +
+            '<img alt="">' +
+            '<p class="visor-texto"><strong></strong><span></span></p>' +
+        '</div>' +
+        '<button type="button" class="visor-cerrar" aria-label="Cerrar">✕</button>' +
+        '<button type="button" class="visor-anterior" aria-label="Captura anterior">‹</button>' +
+        '<button type="button" class="visor-siguiente" aria-label="Captura siguiente">›</button>';
+    document.body.appendChild(visor);
+
+    const imagen = visor.querySelector('img');
+    const titulo = visor.querySelector('.visor-texto strong');
+    const contador = visor.querySelector('.visor-texto span');
+    let fotos = [];
+    let actual = 0;
+
+    function mostrar(i) {
+        actual = (i + fotos.length) % fotos.length;
+        const foto = fotos[actual];
+        imagen.src = foto.href;
+        imagen.alt = foto.titulo;
+        titulo.textContent = foto.titulo;
+        contador.textContent = (actual + 1) + ' / ' + fotos.length;
+    }
+
+    enlacesGaleria.forEach(function (enlace) {
+        enlace.addEventListener('click', function (e) {
+            e.preventDefault();
+            // Sin repetir: la portada y una miniatura pueden apuntar a la misma imagen
+            const vistos = new Set();
+            fotos = [];
+            document.querySelectorAll('a[data-galeria="' + enlace.dataset.galeria + '"]').forEach(function (a) {
+                if (vistos.has(a.href)) return;
+                vistos.add(a.href);
+                fotos.push({ href: a.href, titulo: a.dataset.titulo || '' });
+            });
+            mostrar(fotos.findIndex(function (f) { return f.href === enlace.href; }));
+            visor.showModal();
+        });
+    });
+
+    visor.querySelector('.visor-cerrar').addEventListener('click', function () { visor.close(); });
+    visor.querySelector('.visor-anterior').addEventListener('click', function () { mostrar(actual - 1); });
+    visor.querySelector('.visor-siguiente').addEventListener('click', function () { mostrar(actual + 1); });
+    visor.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowLeft') mostrar(actual - 1);
+        if (e.key === 'ArrowRight') mostrar(actual + 1);
+    });
+    // Clic en el fondo oscuro cierra
+    visor.addEventListener('click', function (e) {
+        if (e.target === visor || e.target.classList.contains('visor-marco')) visor.close();
+    });
+    visor.addEventListener('close', function () { imagen.removeAttribute('src'); });
+}
+
 // Año del pie de página siempre actualizado
 const anio = document.querySelector('#anio');
 if (anio) anio.textContent = new Date().getFullYear();
