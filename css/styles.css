@@ -481,9 +481,19 @@ body{
     position: relative;
     overflow: hidden;
 }
-.proyecto-portada img{
+.proyecto-clip{
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 720 / 338;
+    object-fit: cover;
+    object-position: top center;
+}
+.proyecto-portada img,
+.proyecto-clip{
     transition: transform .5s ease;
 }
+.proyecto-portada:hover .proyecto-clip,
 .proyecto-portada:hover img{
     transform: scale(1.04);
 }
@@ -596,10 +606,24 @@ body{
     margin: .2em 0 0;
     font-weight: 600;
 }
-.caso-portada-img img,
+.caso-video video,
 .caso-galeria img{
     border-radius: .8em;
     box-shadow: 0 1em 2.5em rgba(0, 0, 0, .35);
+}
+.caso-video{
+    display: block;
+}
+.caso-video video{
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #000;
+}
+.caso-video figcaption{
+    margin: .8em 0 0;
+    font-size: .85em;
+    opacity: .75;
 }
 .caso-bloque{
     padding: 3em 0 0;
@@ -759,7 +783,7 @@ body{
 @media (prefers-color-scheme: light){
     .caso-etiqueta{ color: var(--petroleo); }
     .caso-lista li::marker{ color: var(--petroleo); }
-    .caso-portada-img img,
+    .caso-video video,
     .caso-galeria img{ box-shadow: 0 .8em 2em rgba(6, 37, 45, .18); }
 }
 @media (max-width: 600px){

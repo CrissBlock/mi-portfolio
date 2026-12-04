@@ -128,3 +128,11 @@ if (enlacesGaleria.length && typeof HTMLDialogElement === 'function') {
 // Año del pie de página siempre actualizado
 const anio = document.querySelector('#anio');
 if (anio) anio.textContent = new Date().getFullYear();
+
+// Si la persona pidió menos animaciones, el clip de la tarjeta queda quieto
+if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll('video[autoplay]').forEach(function (v) {
+        v.removeAttribute('autoplay');
+        v.pause();
+    });
+}
